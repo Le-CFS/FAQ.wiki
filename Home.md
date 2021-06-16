@@ -79,7 +79,7 @@ Grâce à l’application Student@work, tu peux vérifier le nombre d'heures qu�
 Tu peux travailler plus de 475 heures, mais les cotisations sociales seront alors plus élevées à partir de la 476e heure prestée.
 Tes cotisations sociales de base s’élèvent à 2,71 % de ton salaire perçu chez ton employeur. 
 
-**Le contrat étudiant est utilisé seulement après épuisement du contrat article 17, lors des stages ou des journées sportives. **
+**Le contrat étudiant est utilisé seulement après épuisement du contrat article 17, lors des stages ou des journées sportives.**
 
 # Comment suis-je imposé avec ces différents contrats ? 
 
