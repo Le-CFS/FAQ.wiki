@@ -47,7 +47,7 @@ Vous pouvez réaliser du travail associatif si vous êtes :
     * On ne peut effectuer plus de 50 heures par mois (calculées en moyenne par trimestre).
     * On ne peut avoir que 3 contrats associatifs par an.
     * On ne peut cumuler contrat associatif et convention bénévole (sauf si ceux-ci sont bien distinct par période) ( Attention pour les moniteurs qui travaillent à l’année en + des stages, c’est une information importante !)
-    * Le contrat associatif a une limite maxime de 532,5 € par mois et 6390 euros par an. MAIS, un arrêté a été publié octroyant un doublement de l’indemnité mensuelle pour le troisième trimestre de 2021 uniquement. Cela veut dire que pour la période « Juillet-août-septembre » un montant mensuel de 1050 € est autorisé. Le montant annuel ne change pas. ATTENTION : Si vous percevez des revenus complémentaires par le biais d’une plateforme d’économie collaborative agréée, les revenus cumulés ne peuvent dépasser 6.390 EUR par an.
+    * Le contrat associatif a une limite maxime de 532,5 € par mois et 6390 euros par an. MAIS, un arrêté a été publié octroyant un doublement de l’indemnité mensuelle pour le troisième trimestre de 2021 uniquement. Cela veut dire que pour la période « Juillet-août-septembre » un montant mensuel de 1065 € est autorisé. Le montant annuel ne change pas. ATTENTION : Si vous percevez des revenus complémentaires par le biais d’une plateforme d’économie collaborative agréée, les revenus cumulés ne peuvent dépasser 6.390 EUR par an.
 
 Tous les frais reçus par l’organisation sont compris dans le montant maximal (frais de déplacement et de matériel compris). 
 
