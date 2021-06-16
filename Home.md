@@ -28,7 +28,7 @@ MAIS attention, cette exception n’est pas applicable si :
 
 Dans ces deux cas de figure, le premier montant est d’application soit 1416,16 EU par an.
 
-**La convention bénévole est utilisée pour les activités parascolaires et extrascolaires vu son étendue et non pour les stages.**
+**La convention bénévole est utilisée pour les activités parascolaires et extrascolaires (vu son étendue) et non pour les stages.**
 
 ### Associatif : 
 
