@@ -97,7 +97,7 @@ Pour déterminer si le montant maximal est atteint, vous devez prendre en compte
 Les revenus sont additionnés aux autres revenus imposables et sont imposés à la fin de l’année (13,07 % +/-).
 
 ### ONSS
-Si tu ne gagnes pas plus de 13 000 euros sur l’année (montant approximatif ATTENTION), les revenus en contrat bénévole ne sont pas imposables. 
+Si tu ne gagnes pas plus de 13 000 euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
 
 # Je suis au chômage, quel contrat puis-je avoir et quelles obligations administratives dois-je remplir ? 
 Tu as accès à la convention bénévole et au contrat article 17 mais sous certaines conditions.
