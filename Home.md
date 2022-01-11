@@ -106,7 +106,7 @@ Les barèmes pour les étudiants se font en fonction de l’année de naissance 
 
 [Bénévolat / volontariat (wallonie.be)](https://www.wallonie.be/fr/vivre-en-wallonie/travail/benevolat-volontariat)
 
-[http://www.cessoc.be/node/22674)
+http://www.cessoc.be/node/22674
 
 [Contrat d'occupation d'étudiants - Service public fédéral Emploi, Travail et Concertation sociale (belgique.be)](https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-doccupation-detudiants)
 
