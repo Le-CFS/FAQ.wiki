@@ -1,10 +1,9 @@
 # Quels sont les contrats que tu peux avoir au CFS ? 
 
 1. Bénévole
-2. Associatif
-3. Article 17
-4. Contrat étudiant
-5. Indépendant (facture)
+2. Article 17
+3. Contrat étudiant
+4. Indépendant (facture)
 
 # Quelles sont les conditions d’octroi de ces différents contrats ? 
 
@@ -23,7 +22,6 @@ Les catégories concernées la nôtre :
 Les bénévoles dans le secteur sportif (entraineur sportif, professeur de sport, coach sportif, coordinateur sportif, arbitre, membre du jury, …) 
 
 MAIS attention, cette exception n’est pas applicable si : 
-* Le bénévole est également actif comme travailleur associatif à la même période auprès de l’organisation concernée
 * Le bénévole perçoit une allocation sociale ou de sécurité sociale (à charge de l’ONEM ou du CPAS)
 
 Dans ces deux cas de figure, le premier montant est d’application soit 1416,16 EU par an.
@@ -32,42 +30,25 @@ Dans ces deux cas de figure, le premier montant est d’application soit 1416,16
 
 ### Associatif : 
 
-Le travail associatif consiste en des services rémunérés que vous fournissez pendant votre temps libre au cours de l'année 2021 à des associations sans but lucratif, à des associations de fait ou à des organismes publics actifs dans le secteur du sport.
+Les contrats associatifs n'existent plus à partir du 1er janvier 2022.
 
-Les formalités du contrat associatif ont changé depuis le 01/01/21 mais le CFS rentre toujours en vigueur dans l’application de ce type de contrat. Toutefois, la législation n’est plus aussi souple pour ce type de contrat.
+### Art 17 : NOUVELLE REFORME / remplace le contrat associatif
 
-Voici les choses importantes à savoir en matière de contrats associatifs : 
-* Conditions d’octroi : 
-Vous pouvez réaliser du travail associatif si vous êtes :
-    * travailleur salarié ou fonctionnaire,
-    * indépendant à titre principal,
-    * pensionné.
-* Modalités : 
-    * Il faut être âgé d’au moins 18 ans.
-    * On ne peut effectuer plus de 50 heures par mois (calculées en moyenne par trimestre).
-    * On ne peut avoir que 3 contrats associatifs par an.
-    * On ne peut cumuler contrat associatif et convention bénévole (sauf si ceux-ci sont bien distinct par période) ( Attention pour les moniteurs qui travaillent à l’année en + des stages, c’est une information importante !)
-    * Le contrat associatif a une limite maxime de 532,5 € par mois et 6390 euros par an. MAIS, un arrêté a été publié octroyant un doublement de l’indemnité mensuelle pour le troisième trimestre de 2021 uniquement. Cela veut dire que pour la période « Juillet-août-septembre » un montant mensuel de 1065 € est autorisé. Le montant annuel ne change pas. ATTENTION : Si vous percevez des revenus complémentaires par le biais d’une plateforme d’économie collaborative agréée, les revenus cumulés ne peuvent dépasser 6.390 EUR par an.
+Les contrats article 17 sont accessibles à tout le monde dans le secteur sportif et culturel SAUF si vous avez été lié par un contrat de travail avec le CFS l'année précédente.
 
-Tous les frais reçus par l’organisation sont compris dans le montant maximal (frais de déplacement et de matériel compris). 
+L'ancien régime prévoyait 25 jours de travail en contrat article 17. A partir du 1er janvier 2022 ces jours sont transformé en heures : 
+Secteur sportif : 450 heures sur l'année et 150 h maximum par trimestre (sauf pour le troisième trimestre, 285 h maximum)
+Secteur culturel : 300 heures sur l'année et 100 h maximum par trimestre (sauf pour le troisième trimestre, 190 h maximum).
 
-Liste des activités autorisées
-Constituent du « travail associatif » les activités suivantes :
-    * animateur, chef, moniteur ou coordinateur qui dispense une initiation sportive et/ou des activités sportives ;
-    * entraîneur sportif, professeur de sport, coach sportif, coordinateur des sports pour les jeunes, arbitre sportif, membre du jury, steward, responsable du terrain ou du matériel, signaleur lors de compétitions sportives ;
-    * concierge d’infrastructure sportive ;
-    * aide et appui occasionnels ou à petite échelle dans le domaine de la gestion administrative, l’administration, le classement des archives ou dans le cadre d’une responsabilité logistique pour des activités dans le secteur sportif ;
-    * aide occasionnelle ou à petite échelle pour l’élaboration de newsletters ou d’autres publications (telles que les sites internet) dans le secteur sportif ;
-    * animateur de formations, de conférences et de présentations dans le secteur sportif.
+Attention, un maximum de 190 heures sur l'année sera autorisé pour les étudiants. Après ces 190 heures, l'étudiant devra être sous contrat étudiant (maximum de 475 heures par an). La seule différence est qu'avec le contrat article 17, il n'y a pas de cotisations sociales.
 
-**Le contrat associatif peut être utilisée pour les stages ou pour les activités parascolaires et extrascolaires.**
+Cumul avec convention bénévole autorisé SSI les périodes sont bien distinctes (activités para, extra à l'année VS stages).
 
-### Art 17
+Ces prestations sont exonérées des cotisations sociales (à condition de ne pas dépasser le quota d'heures fixé). 
 
-Les contrats article 17 sont accessibles à tout le monde dans le secteur sportif. 
-En tant qu’étudiant, il n’y a pas de cotisations sociales pour les contrats article 17. 
-En tant qu’employé ou autres, les revenus sont imposables normalement avec les autres revenus perçus sur l’année (de 13,07% +/-). 
-Il y a un maximum de 25 jours d’article 17 par an (ATTENTION : cette année, le gouvernement octroie 50 jours d’article 17 !) 
+Il y aura une contribution à l'impôt de 10 % pour les employés (les montants perçus avec un contrat art17 seront surement mis dans une catégorie "divers" dans la déclaration de vos impôts). Cela est une bonne nouvelle ! Avant, les contrats article17 étaient soumis normalement aux impôts, ce qui n'est désormais plus le cas.
+
+Grâce à l'application article17@work, vous pourrez vérifier le nombre d'heures qu'il vous reste (application en cours de création).
 
 **Le contrat article 17 est utilisé pour les stages et pour les journées sportives.**
 
@@ -87,14 +68,10 @@ Tes cotisations sociales de base s’élèvent à 2,71 % de ton salaire perçu c
 Tant que les plafonds ne sont pas dépassés, il ne doit pas y avoir de retenues fiscales ou sociales sur les indemnités de bénévole et il ne faut pas établir de fiche fiscale avec les montants perçus.
 
 ### Associatif
-Ces revenus sont imposés à un taux de 20 % (équivalent à 10% en pratique car les frais forfaitaires sont déduits à hauteur de 50 %) et sont considérés comme des revenus divers, tant que le montant maximal annuel ne dépasse pas 6390 EUR. Si vous dépassez ce plafond de 6390 EUR, ils seront requalifiés de revenus professionnels.
-
-Pour déterminer si le montant maximal est atteint, vous devez prendre en compte deux types de revenus :
-* les revenus perçus par le biais de l’économie collaborative,
-* les revenus perçus par le biais du travail associatif.
+Les contrats associatifs sont supprimés à partir du 1er janvier 2022.
 
 ### Article 17
-Les revenus sont additionnés aux autres revenus imposables et sont imposés à la fin de l’année (13,07 % +/-).
+Imposable à hauteur de seulement 10% des revenus.
 
 ### ONSS
 Si tu ne gagnes pas plus de 13 000 euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
@@ -106,15 +83,13 @@ Pour travailler en tant que bénévole en étant au chômage tu dois, au préala
 
 Si tu souhaites travailler pendant les stages en contrat article 17 alors, dans ce cas, tu devras noircir tes cases pour cette activité auprès de ton organisme de paiement.
 
-# Je n’ai plus de jours article 17, vers quoi me diriger ? 
+# Je n’ai plus d'heures en article 17, vers quoi me diriger ? 
 
-Si tu veux travailler pendant les stages mais que tu n’as plus de jours en article 17 et que tu n’entres pas dans les conditions d’octroi pour le contrat associatif alors on se voit l’année prochaine avec une grande hâte ! 😊 
+Si tu veux travailler pendant les stages mais que tu n’as plus d'heures en article 17 alors on se voit l’année prochaine avec une grande hâte ! 😊 
 
 # Je travaille en tant que bénévole au CFS sur l’année scolaire, quel contrat puis-je avoir lors des stages ? 
 
-Si la période de ton contrat associatif est bien distincte périodiquement par ta convention bénévole sur l’année, alors tu peux être sous contrat associatif en période de stages.
-
-Dans le cas contraire, tu peux avoir un contrat en article 17 lors des stages MAIS tu devras noircir tes cases pour le chômage. 
+Si la période de ton contrat article 17 est bien distincte périodiquement avec ta convention bénévole sur l’année, alors tu peux être sous contrat article 17 en période de stages.
 
 # Quelle sera ma rémunération au CFS ? 
 
@@ -131,9 +106,7 @@ Les barèmes pour les étudiants se font en fonction de l’année de naissance 
 
 [Bénévolat / volontariat (wallonie.be)](https://www.wallonie.be/fr/vivre-en-wallonie/travail/benevolat-volontariat)
 
-[Travail associatif - Travail associatif](https://www.travailassociatif.be/fr/travail-associatif.html)
-
-[Travail associatif | SPF Finances (belgium.be)](https://finances.belgium.be/fr/asbl/travail-associatif)
+[http://www.cessoc.be/node/22674)
 
 [Contrat d'occupation d'étudiants - Service public fédéral Emploi, Travail et Concertation sociale (belgique.be)](https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-doccupation-detudiants)
 
