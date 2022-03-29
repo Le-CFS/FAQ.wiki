@@ -23,6 +23,9 @@ Les bénévoles dans le secteur sportif (entraineur sportif, professeur de sport
 
 MAIS attention, cette exception n’est pas applicable si : 
 * Le bénévole perçoit une allocation sociale ou de sécurité sociale (à charge de l’ONEM ou du CPAS)
+* Droit passerelle, allocation chômage, invalidité, pension
+
+Attention, si tu es au chômage ou pensionné, tu dois remplir un document C45B avant de commencer sous convention bénévole.
 
 Dans ces deux cas de figure, le premier montant est d’application soit 1416,16 EU par an.
 
@@ -49,6 +52,8 @@ Ces prestations sont exonérées des cotisations sociales (à condition de ne pa
 Il y aura une contribution à l'impôt de 10 % pour les employés (les montants perçus avec un contrat art17 seront surement mis dans une catégorie "divers" dans la déclaration de vos impôts). Cela est une bonne nouvelle ! Avant, les contrats article17 étaient soumis normalement aux impôts, ce qui n'est désormais plus le cas.
 
 Grâce à l'application article17@work, vous pourrez vérifier le nombre d'heures qu'il vous reste (application en cours de création).
+
+**Attention**, suite à la nouvelle réforme, les contrats article 17 ne sont plus accessible aux personnes qui sont sous le chômage ni aux personnes qui sont reconnues invalides. 
 
 **Le contrat article 17 est utilisé pour les stages et pour les journées sportives.**
 
