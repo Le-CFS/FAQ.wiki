@@ -10,7 +10,7 @@
 ### Bénévole
 
 Lorsqu’on parle de bénévolat, nous ne parlons pas de rémunération ni de contrat mais bien de défraiement et de convention. 
-Les frais peuvent être remboursés à concurrence d’un forfait maximal de 35,41 EUR par jour et 1416,16 euros par an (ou 2600,90 euros pour certaines catégories).
+Les frais peuvent être remboursés à concurrence d’un forfait maximal de 36,84 EUR par jour et 1473,37 euros par an (ou 2705,97 euros pour certaines catégories).
 
 Les frais peuvent également être remboursés sous forme de remboursement frais réels (sur base de pièce justificatives). 
 Mais ATTENTION, les deux méthodes ne sont pas cumulables. 
