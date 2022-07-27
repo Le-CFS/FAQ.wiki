@@ -14,7 +14,7 @@ Les frais peuvent être remboursés à concurrence d’un forfait maximal de 36,
 
 Les frais peuvent également être remboursés sous forme de remboursement frais réels (sur base de pièce justificatives). 
 Mais ATTENTION, les deux méthodes ne sont pas cumulables. 
-Au CFS, nous utilisation la méthode d’un forfait (sur base des taux horaires et des barèmes de chacun). Avec cette méthode, nous pouvons combiner le remboursement des frais de transport réels (à hauteur de maximum 2000 km par an, soit 0,3707 €/km parcourus). Attention, une nouvelle fois, selon les barèmes de chacun (ce n’est pas nécessairement dû). 
+Au CFS, nous utilisation la méthode d’un forfait (sur base des taux horaires et des barèmes de chacun). Avec cette méthode, nous pouvons combiner le remboursement des frais de transport réels (à hauteur de maximum 2000 km par an, soit 0,4170 €/km parcourus (ou 0.25€/km à vélo)). Attention, une nouvelle fois, selon les barèmes de chacun (ce n’est pas nécessairement dû). 
 L’indemnité majorée pour des catégories spécifiques : 
 Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 36,84 EUR par jour mais pour un total de 2705,97 EUR par an (montant indexé chaque année). 
 
