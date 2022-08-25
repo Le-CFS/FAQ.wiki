@@ -29,6 +29,8 @@ Attention, si tu es au chômage ou pensionné, tu dois remplir un document C45B 
 
 Dans ces deux cas de figure, le premier montant est d’application soit 1473,37 EU par an.
 
+Une personne qui travaille en tant qu'indépendant au CFS ne peut pas cumuler avec un contrat bénévole dans la même asbl. 
+
 **La convention bénévole est utilisée pour les activités parascolaires et extrascolaires (vu son étendue) et non pour les stages.**
 
 ### Associatif : 
@@ -90,7 +92,7 @@ Si tu souhaites travailler pendant les stages en contrat article 17 alors, dans 
 
 # Je n’ai plus d'heures en article 17, vers quoi me diriger ? 
 
-Si tu veux travailler pendant les stages mais que tu n’as plus d'heures en article 17 alors on se voit l’année prochaine avec une grande hâte ! 😊 
+Si tu veux travailler pendant les stages mais que tu n’as plus d'heures en article 17 alors on se voit l’année prochaine avec une grande hâte ! 😊
 
 # Je travaille en tant que bénévole au CFS sur l’année scolaire, quel contrat puis-je avoir lors des stages ? 
 
