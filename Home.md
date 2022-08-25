@@ -118,3 +118,5 @@ http://www.cessoc.be/node/22674
 [Contrat d'occupation d'étudiants - Service public fédéral Emploi, Travail et Concertation sociale (belgique.be)](https://emploi.belgique.be/fr/themes/contrats-de-travail/contrats-de-travail-particuliers/contrat-doccupation-detudiants)
 
 [FAQ : A propos du travail étudiant - Student@work.be (mysocialsecurity.be)](https://www.mysocialsecurity.be/student/fr/a-propos-travail-etudiant/index.html)
+
+[https://www.cessoc.be/content/reforme-de-larticle-17-elargissement-et-flexibilisation]
