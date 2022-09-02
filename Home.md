@@ -78,7 +78,7 @@ Tant que les plafonds ne sont pas dépassés, il ne doit pas y avoir de retenues
 Les contrats associatifs sont supprimés à partir du 1er janvier 2022.
 
 ### Article 17
-Imposable à hauteur de seulement 10% des revenus.
+Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 6540 euros. Si les montants annuels dépassent 6540 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
 
 ### ONSS
 Si tu ne gagnes pas plus de 13 000 euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
