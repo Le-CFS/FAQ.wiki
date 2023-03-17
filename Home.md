@@ -10,13 +10,13 @@
 ### Bénévole
 
 Lorsqu’on parle de bénévolat, nous ne parlons pas de rémunération ni de contrat mais bien de défraiement et de convention. 
-Les frais peuvent être remboursés à concurrence d’un forfait maximal de 36,84 EUR par jour et 1473,37 euros par an (ou 2705,97 euros pour certaines catégories).
+Les frais peuvent être remboursés à concurrence d’un forfait maximal de 40,67 EUR par jour et 1626,77 euros par an (ou 2987,70 euros pour certaines catégories dont le **secteur sportif**).
 
 Les frais peuvent également être remboursés sous forme de remboursement frais réels (sur base de pièce justificatives). 
 Mais ATTENTION, les deux méthodes ne sont pas cumulables. 
 Au CFS, nous utilisation la méthode d’un forfait (sur base des taux horaires et des barèmes de chacun). Avec cette méthode, nous pouvons combiner le remboursement des frais de transport réels (à hauteur de maximum 2000 km par an, soit 0,4170 €/km parcourus (ou 0.25€/km à vélo)). Attention, une nouvelle fois, selon les barèmes de chacun (ce n’est pas nécessairement dû). 
 L’indemnité majorée pour des catégories spécifiques : 
-Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 36,84 EUR par jour mais pour un total de 2705,97 EUR par an (montant indexé chaque année). 
+Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 40,67 EUR par jour mais pour un total de 2987,70 EUR par an (montant indexé chaque année). 
 
 Les catégories concernées la nôtre : 
 Les bénévoles dans le secteur sportif (entraineur sportif, professeur de sport, coach sportif, coordinateur sportif, arbitre, membre du jury, …) 
@@ -41,11 +41,13 @@ Les contrats associatifs n'existent plus à partir du 1er janvier 2022.
 
 Les contrats article 17 sont accessibles à tout le monde dans le secteur sportif et culturel SAUF si vous avez été lié par un contrat de travail avec le CFS l'année précédente.
 
-L'ancien régime prévoyait 25 jours de travail en contrat article 17. A partir du 1er janvier 2022 ces jours sont transformé en heures : 
+L'ancien régime prévoyait 25 jours de travail en contrat article 17. A partir du 1er janvier 2022 (toujours vrai en 2023) ces jours sont transformé en heures : 
 Secteur sportif : 450 heures sur l'année et 150 h maximum par trimestre (sauf pour le troisième trimestre, 285 h maximum)
 Secteur culturel : 300 heures sur l'année et 100 h maximum par trimestre (sauf pour le troisième trimestre, 190 h maximum).
 
-Attention, un maximum de 190 heures sur l'année sera autorisé pour les étudiants. Après ces 190 heures, l'étudiant devra être sous contrat étudiant (maximum de 475 heures par an). La seule différence est qu'avec le contrat article 17, il n'y a pas de cotisations sociales.
+Les frais peuvent être remboursés à concurrence d’un forfait maximal de 7170,00 euros par an.
+
+Attention, un maximum de 190 heures sur l'année sera autorisé pour les étudiants. Après ces 190 heures, l'étudiant devra être sous contrat étudiant (maximum de 600 heures par an). La seule différence est qu'avec le contrat article 17, il n'y a pas de cotisations sociales.
 
 Cumul avec convention bénévole autorisé SSI les périodes sont bien distinctes (activités para, extra à l'année VS stages).
 
@@ -62,9 +64,9 @@ Grâce à l'application article17@work, vous pourrez vérifier le nombre d'heure
 ### ONSS : contrats étudiants
 
 Lorsque les étudiants n’ont plus d’article 17, il est possible d’avoir un contrat étudiant au CFS.
-En tant qu’étudiant, tu reçois de l’État un solde de 475 heures par an. Pour ces 475 heures, tu paies moins de cotisations sociales qu’un travailleur normal.
+En tant qu’étudiant, tu reçois de l’État un solde de 600 heures par an. Pour ces 600 heures, tu paies moins de cotisations sociales qu’un travailleur normal.
 Grâce à l’application Student@work, tu peux vérifier le nombre d'heures qu’il te reste.
-Tu peux travailler plus de 475 heures, mais les cotisations sociales seront alors plus élevées à partir de la 476e heure prestée.
+Tu peux travailler plus de 600 heures, mais les cotisations sociales seront alors plus élevées à partir de la 601e heure prestée.
 Tes cotisations sociales de base s’élèvent à 2,71 % de ton salaire perçu chez ton employeur. 
 
 **Le contrat étudiant est utilisé seulement après épuisement du contrat article 17, lors des stages ou des journées sportives.**
@@ -78,7 +80,7 @@ Tant que les plafonds ne sont pas dépassés, il ne doit pas y avoir de retenues
 Les contrats associatifs sont supprimés à partir du 1er janvier 2022.
 
 ### Article 17
-Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 6540 euros. Si les montants annuels dépassent 6540 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
+Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 7170 euros. Si les montants annuels dépassent 7170 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
 
 ### ONSS
 Si tu ne gagnes pas plus de 13 000 euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
