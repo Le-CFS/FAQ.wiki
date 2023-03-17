@@ -27,7 +27,7 @@ MAIS attention, cette exception n’est pas applicable si :
 
 Attention, si tu es au chômage ou pensionné, tu dois remplir un document C45B avant de commencer sous convention bénévole.
 
-Dans ces deux cas de figure, le premier montant est d’application soit 1473,37 EU par an.
+Dans ces deux cas de figure, le premier montant est d’application soit 1626,77 EU par an.
 
 Une personne qui travaille en tant qu'indépendant au CFS ne peut pas cumuler avec un contrat bénévole dans la même asbl. 
 
