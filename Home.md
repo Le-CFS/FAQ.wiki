@@ -10,13 +10,13 @@
 ### Bénévole
 
 Lorsqu’on parle de bénévolat, nous ne parlons pas de rémunération ni de contrat mais bien de défraiement et de convention. 
-Les frais peuvent être remboursés à concurrence d’un forfait maximal de 40,67 EUR par jour et 1626,77 euros par an (ou 2987,70 euros pour certaines catégories dont le **secteur sportif**).
+Les frais peuvent être remboursés à concurrence d’un forfait maximal de 41,48 EUR par jour et 1.659,29 euros par an (ou 2987,70 euros pour certaines catégories dont le **secteur sportif**).
 
 Les frais peuvent également être remboursés sous forme de remboursement frais réels (sur base de pièce justificatives). 
 Mais ATTENTION, les deux méthodes ne sont pas cumulables. 
 Au CFS, nous utilisation la méthode d’un forfait (sur base des taux horaires et des barèmes de chacun). Avec cette méthode, nous pouvons combiner le remboursement des frais de transport réels (à hauteur de maximum 2000 km par an, soit 0,4170 €/km parcourus (ou 0.25€/km à vélo)). Attention, une nouvelle fois, selon les barèmes de chacun (ce n’est pas nécessairement dû). 
 L’indemnité majorée pour des catégories spécifiques : 
-Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 40,67 EUR par jour mais pour un total de 2987,70 EUR par an (montant indexé chaque année). 
+Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 41,48 EUR par jour mais pour un total de 3047,43 EUR par an (montant indexé chaque année). 
 
 Les catégories concernées la nôtre : 
 Les bénévoles dans le secteur sportif (entraineur sportif, professeur de sport, coach sportif, coordinateur sportif, arbitre, membre du jury, …) 
@@ -27,7 +27,7 @@ MAIS attention, cette exception n’est pas applicable si :
 
 Attention, si tu es au chômage ou pensionné, tu dois remplir un document C45B avant de commencer sous convention bénévole.
 
-Dans ces deux cas de figure, le premier montant est d’application soit 1626,77 EU par an.
+Dans ces deux cas de figure, le premier montant est d’application soit 1.659,29 EU par an.
 
 Une personne qui travaille en tant qu'indépendant au CFS ne peut pas cumuler avec un contrat bénévole dans la même asbl. 
 
@@ -49,11 +49,13 @@ Les frais peuvent être remboursés à concurrence d’un forfait maximal de 717
 
 Attention, un maximum de 190 heures sur l'année sera autorisé pour les étudiants. Après ces 190 heures, l'étudiant devra être sous contrat étudiant (maximum de 600 heures par an). La seule différence est qu'avec le contrat article 17, il n'y a pas de cotisations sociales.
 
-Cumul avec convention bénévole autorisé SSI les périodes sont bien distinctes (activités para, extra à l'année VS stages).
+Cumul avec convention bénévole autorisé SI les périodes sont bien distinctes (activités para, extra à l'année VS stages).
 
-Ces prestations sont exonérées des cotisations sociales (à condition de ne pas dépasser le quota d'heures fixé). 
+Ces prestations sont exonérées des cotisations sociales (à condition de ne pas dépasser le quota d'heures fixé).Par contre, l'article 17 ne prévoit pas de dispense sur le plan fiscal.
 
-Il y aura une contribution à l'impôt de 10 % pour les employés (les montants perçus avec un contrat art17 seront surement mis dans une catégorie "divers" dans la déclaration de vos impôts). Cela est une bonne nouvelle ! Avant, les contrats article17 étaient soumis normalement aux impôts, ce qui n'est désormais plus le cas.
+Il y aura une contribution à l'impôt de 10 % pour les employés (les montants perçus avec un contrat art17 sont mis dans une catégorie "divers" dans la déclaration de vos impôts). Aucune retenue ne doit être faite directement par l’employeur. Par contre, les revenus doivent être mentionnés dans la déclaration à l'impôt des personnes physiques.
+
+Si les limites horaires ou le plafond de revenus sont dépassés, les revenus sont considérés pour leur totalité comme des revenus professionnels et seront donc imposables globalement (c'est-à-dire avec les autres revenus professionnels, mobiliers et immobiliers) au taux progressif de l'impôt des personnes physiques qui va de 25% à 50% (pour autant que les revenus dépassent le montant de la quotité exemptée d'impôt).
 
 Grâce à l'application article17@work, vous pourrez vérifier le nombre d'heures qu'il vous reste (application en cours de création).
 
@@ -83,7 +85,7 @@ Les contrats associatifs sont supprimés à partir du 1er janvier 2022.
 Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 7170 euros. Si les montants annuels dépassent 7170 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
 
 ### ONSS
-Si tu ne gagnes pas plus de 13 000 euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
+Si tu ne gagnes pas plus de 11.952,50€ brut euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
 
 # Je suis au chômage, quel contrat puis-je avoir et quelles obligations administratives dois-je remplir ? 
 Tu as accès à la convention bénévole et au contrat article 17 mais sous certaines conditions.
