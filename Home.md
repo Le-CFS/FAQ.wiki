@@ -10,13 +10,13 @@
 ### Bénévole
 
 Lorsqu’on parle de bénévolat, nous ne parlons pas de rémunération ni de contrat mais bien de défraiement et de convention. 
-Les frais peuvent être remboursés à concurrence d’un forfait maximal de 41,48 EUR par jour et 1.659,29 euros par an (ou 2987,70 euros pour certaines catégories dont le **secteur sportif**).
+Les frais peuvent être remboursés à concurrence d’un forfait maximal de 42,31 EUR par jour et 1.692,51 euros par an (ou 3108,44 euros pour certaines catégories dont le **secteur sportif**).
 
 Les frais peuvent également être remboursés sous forme de remboursement frais réels (sur base de pièce justificatives). 
 Mais ATTENTION, les deux méthodes ne sont pas cumulables. 
 Au CFS, nous utilisation la méthode d’un forfait (sur base des taux horaires et des barèmes de chacun). Avec cette méthode, nous pouvons combiner le remboursement des frais de transport réels (à hauteur de maximum 2000 km par an, soit 0,4170 €/km parcourus (ou 0.25€/km à vélo)). Attention, une nouvelle fois, selon les barèmes de chacun (ce n’est pas nécessairement dû). 
 L’indemnité majorée pour des catégories spécifiques : 
-Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 41,48 EUR par jour mais pour un total de 3047,43 EUR par an (montant indexé chaque année). 
+Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 42,31 EUR par jour mais pour un total de 3108,44 EUR par an (montant indexé chaque année). 
 
 Les catégories concernées la nôtre : 
 Les bénévoles dans le secteur sportif (entraineur sportif, professeur de sport, coach sportif, coordinateur sportif, arbitre, membre du jury, …) 
