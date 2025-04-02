@@ -45,7 +45,7 @@ L'ancien régime prévoyait 25 jours de travail en contrat article 17. A partir 
 Secteur sportif : 450 heures sur l'année et 150 h maximum par trimestre (sauf pour le troisième trimestre, 285 h maximum)
 Secteur culturel : 300 heures sur l'année et 100 h maximum par trimestre (sauf pour le troisième trimestre, 190 h maximum).
 
-Les frais peuvent être remboursés à concurrence d’un forfait maximal de 7170,00 euros par an.
+En 2025, Les frais peuvent être remboursés à concurrence d’un forfait maximal de 7700,00 euros par an.
 
 Attention, un maximum de 190 heures sur l'année sera autorisé pour les étudiants. Après ces 190 heures, l'étudiant devra être sous contrat étudiant (maximum de 600 heures par an). La seule différence est qu'avec le contrat article 17, il n'y a pas de cotisations sociales.
 
