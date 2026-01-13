@@ -10,13 +10,13 @@
 ### Bénévole
 
 Lorsqu’on parle de bénévolat, nous ne parlons pas de rémunération ni de contrat mais bien de défraiement et de convention. 
-Les frais peuvent être remboursés à concurrence d’un forfait maximal de 42,31 EUR par jour et 1.692,51 euros par an (ou 3108,44 euros pour certaines catégories dont le **secteur sportif**).
+Les frais peuvent être remboursés à concurrence d’un forfait maximal de 44,02 EUR par jour et 1.760,83 euros par an (ou 3233,91 euros pour certaines catégories dont le **secteur sportif**).
 
 Les frais peuvent également être remboursés sous forme de remboursement frais réels (sur base de pièce justificatives). 
 Mais ATTENTION, les deux méthodes ne sont pas cumulables. 
-Au CFS, nous utilisation la méthode d’un forfait (sur base des taux horaires et des barèmes de chacun). Avec cette méthode, nous pouvons combiner le remboursement des frais de transport réels (à hauteur de maximum 2000 km par an, soit 0,4170 €/km parcourus (ou 0.25€/km à vélo)). Attention, une nouvelle fois, selon les barèmes de chacun (ce n’est pas nécessairement dû). 
+Au CFS, nous utilisation la méthode d’un forfait (sur base des taux horaires et des barèmes de chacun). Avec cette méthode, nous pouvons combiner le remboursement des frais de transport réels (à hauteur de maximum 2000 km par an, soit 0,4326 €/km parcourus (ou 0.25€/km à vélo)). Attention, une nouvelle fois, selon les barèmes de chacun (ce n’est pas nécessairement dû). 
 L’indemnité majorée pour des catégories spécifiques : 
-Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 42,31 EUR par jour mais pour un total de 3108,44 EUR par an (montant indexé chaque année). 
+Pour certaines catégories, le bénévole peut être défrayer pour un montant maximal de 44,02 EUR par jour mais pour un total de 3233,91 EUR par an (montant indexé chaque année). 
 
 Les catégories concernées la nôtre : 
 Les bénévoles dans le secteur sportif (entraineur sportif, professeur de sport, coach sportif, coordinateur sportif, arbitre, membre du jury, …) 
@@ -27,7 +27,7 @@ MAIS attention, cette exception n’est pas applicable si :
 
 Attention, si tu es au chômage ou pensionné, tu dois remplir un document C45B avant de commencer sous convention bénévole.
 
-Dans ces deux cas de figure, le premier montant est d’application soit 1.659,29 EU par an.
+Dans ces deux cas de figure, le premier montant est d’application soit 1.760,83 EU par an.
 
 Une personne qui travaille en tant qu'indépendant au CFS ne peut pas cumuler avec un contrat bénévole dans la même asbl. 
 
@@ -61,7 +61,7 @@ Grâce à l'application article17@work, vous pourrez vérifier le nombre d'heure
 
 **Attention**, suite à la nouvelle réforme, les contrats article 17 ne sont plus accessible aux personnes qui sont sous le chômage ni aux personnes qui sont reconnues invalides. 
 
-**Le contrat article 17 est utilisé pour les stages et pour les journées sportives.**
+**Le contrat article 17 est utilisé pour les stages, les journées sportives, les évents et les anniversaires.**
 
 ### ONSS : contrats étudiants
 
@@ -82,7 +82,7 @@ Tant que les plafonds ne sont pas dépassés, il ne doit pas y avoir de retenues
 Les contrats associatifs sont supprimés à partir du 1er janvier 2022.
 
 ### Article 17
-Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 7170 euros. Si les montants annuels dépassent 7170 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
+Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 7170 euros. Si les montants annuels dépassent 7700 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
 
 ### ONSS
 Si tu ne gagnes pas plus de 11.952,50€ brut euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
