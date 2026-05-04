@@ -45,7 +45,7 @@ L'ancien régime prévoyait 25 jours de travail en contrat article 17. A partir 
 Secteur sportif : 450 heures sur l'année et 150 h maximum par trimestre (sauf pour le troisième trimestre, 285 h maximum)
 Secteur culturel : 300 heures sur l'année et 100 h maximum par trimestre (sauf pour le troisième trimestre, 190 h maximum).
 
-En 2025, Les frais peuvent être remboursés à concurrence d’un forfait maximal de 7700,00 euros par an.
+En 2026, Les frais peuvent être remboursés à concurrence d’un forfait maximal de 7890,00 euros par an.
 
 Attention, un maximum de 190 heures sur l'année sera autorisé pour les étudiants. Après ces 190 heures, l'étudiant devra être sous contrat étudiant (maximum de 600 heures par an). La seule différence est qu'avec le contrat article 17, il n'y a pas de cotisations sociales.
 
@@ -82,7 +82,7 @@ Tant que les plafonds ne sont pas dépassés, il ne doit pas y avoir de retenues
 Les contrats associatifs sont supprimés à partir du 1er janvier 2022.
 
 ### Article 17
-Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 7170 euros. Si les montants annuels dépassent 7700 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
+Imposable à hauteur de seulement 10% des revenus si et seulement si les montants annuels ne dépassent pas 7890 euros. Si les montants annuels dépassent 7890 euros, alors vous passez à une imposition normale (soit àpd 25% ou + selon vos revenus totaux)
 
 ### ONSS
 Si tu ne gagnes pas plus de 11.952,50€ brut euros sur l’année (montant approximatif ATTENTION), les revenus en contrat étudiant ne sont pas imposables. 
